@@ -52,3 +52,15 @@ tasks.register('welcomeGroup2') {
     }
 }
 
+tasks.register('startBankingSystem') {
+    group = 'Business Tasks'
+    description = 'Starts the Banking System project.'
+
+    doLast {
+        println '================================'
+        println 'Banking System Started!'
+        println 'Welcome to Group 2 Banking App.'
+        println 'System is ready.'
+        println '================================'
+    }
+}
